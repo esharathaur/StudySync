@@ -1,0 +1,338 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudySync - Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h2>StudySync<span>.</span></h2>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-link active">▦ Dashboard</a>
+                <a href="#" class="nav-link">▤ My Tasks</a>
+                <a href="#" class="nav-link">◷ Study Planner</a>
+                <a href="#" class="nav-link">▥ Analytics</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="#" class="nav-link">⚙ Settings</a>
+                <a href="#" class="nav-link">? Help &amp; Support</a>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- HEADER -->
+            <header class="dashboard-header">
+                <div>
+                    <h1>My Dashboard</h1>
+                    <p>Welcome back! Ready to achieve your goals?</p>
+                </div>
+
+                <div class="profile">
+                    <span>👋</span>
+                    <span>Student</span>
+                </div>
+            </header>
+
+
+            <!-- WELCOME CARD -->
+            <section class="welcome-card">
+                <div>
+                    <h2>Make today count! 💜</h2>
+                    <p>Small steps every day lead to big achievements.</p>
+                </div>
+
+                <button id="startButton" type="button">
+                    Start Studying →
+                </button>
+            </section>
+
+
+            <!-- STATISTICS -->
+            <section class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-icon purple">☑</div>
+                    <p>Tasks Completed</p>
+
+                    <h2>
+                        <span id="completedCount">0</span>
+                        /
+                        <span id="totalCount">3</span>
+                    </h2>
+
+                    <small id="taskProgress">
+                        3 tasks remaining. Keep going!
+                    </small>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-icon green">◷</div>
+                    <p>Study Hours</p>
+                    <h2>24.5 <span>hrs</span></h2>
+                    <small>This week</small>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-icon orange">✦</div>
+                    <p>Daily Streak</p>
+                    <h2>7 <span>days</span></h2>
+                    <small>Keep it going!</small>
+                </div>
+
+            </section>
+
+
+<!-- STUDY SESSION TIMER -->
+<section class="timer-card">
+
+    <div class="section-heading">
+        <div>
+            <h3>Focus Timer ⏱️</h3>
+            <p>Stay focused and make every minute count.</p>
+        </div>
+    </div>
+
+    <div class="timer-content">
+
+        <div class="timer-circle">
+            <span id="timerDisplay">25:00</span>
+            <small>FOCUS TIME</small>
+        </div>
+
+        <div class="timer-buttons">
+
+            <button id="timerStart" type="button">
+                ▶ Start
+            </button>
+
+            <button id="timerPause" type="button">
+                ⏸ Pause
+            </button>
+
+            <button id="timerReset" type="button">
+                ↻ Reset
+            </button>
+
+        </div>
+
+        <p id="timerMessage">
+            Ready to focus? Let's begin! 💜
+        </p>
+
+    </div>
+
+</section>
+
+
+
+            <!-- DASHBOARD CONTENT -->
+            <section class="dashboard-grid">
+
+                <!-- TASKS CARD -->
+                <div class="tasks-card">
+
+                    <div class="section-heading">
+                        <div>
+                            <h3>Today's Tasks</h3>
+                            <p>Stay focused on your goals.</p>
+                        </div>
+
+                        <button
+                            id="addTaskButton"
+                            class="add-task-btn"
+                            type="button">
+                            + Add Task
+                        </button>
+                    </div>
+
+
+                    <!-- TASK LIST -->
+                    <div class="task-list" id="taskList">
+
+
+                        <!-- TASK 1 -->
+                        <div class="task-item">
+
+                            <button
+                                class="task-check"
+                                type="button"
+                                aria-label="Mark task complete"
+                                aria-pressed="false">
+                            </button>
+
+                            <div class="task-details">
+                                <strong>Practice Python</strong>
+                                <small>Programming · 1 hour</small>
+                            </div>
+
+                            <button class="edit-task-btn" type="button"
+    aria-label="Edit task">✏️</button>
+
+                            <button
+                                class="delete-task-btn"
+                                type="button"
+                                aria-label="Delete Practice Python task">
+                                🗑️
+                            </button>
+
+                            <span class="priority high">High</span>
+
+                        </div>
+
+
+                        <!-- TASK 2 -->
+                        <div class="task-item">
+
+                            <button
+                                class="task-check"
+                                type="button"
+                                aria-label="Mark task complete"
+                                aria-pressed="false">
+                            </button>
+
+                            <div class="task-details">
+                                <strong>Revise Data Structures</strong>
+                                <small>DSA · 45 minutes</small>
+                            </div>
+
+                            <button class="edit-task-btn" type="button"
+    aria-label="Edit task">✏️</button>
+
+                            <button
+                                class="delete-task-btn"
+                                type="button"
+                                aria-label="Delete Data Structures task">
+                                🗑️
+                            </button>
+
+                            <span class="priority medium">Medium</span>
+
+                        </div>
+
+
+                        <!-- TASK 3 -->
+                        <div class="task-item">
+
+                            <button
+                                class="task-check"
+                                type="button"
+                                aria-label="Mark task complete"
+                                aria-pressed="false">
+                            </button>
+
+                            <div class="task-details">
+                                <strong>Complete assignment</strong>
+                                <small>College · 30 minutes</small>
+                            </div>
+
+                            <button class="edit-task-btn" type="button"
+    aria-label="Edit task">✏️</button>
+
+                            <button
+                                class="delete-task-btn"
+                                type="button"
+                                aria-label="Delete assignment task">
+                                🗑️
+                            </button>
+
+                            <span class="priority low">Low</span>
+
+                        </div>
+
+
+                    </div>
+                    <!-- END TASK LIST -->
+
+                </div>
+
+
+                <!-- STUDY SCHEDULE -->
+                <div class="schedule-card">
+
+                    <div class="section-heading">
+                        <div>
+                            <h3>Study Schedule</h3>
+                            <p>Your upcoming sessions.</p>
+                        </div>
+                    </div>
+
+
+                    <div class="schedule-list">
+
+                        <div class="schedule-item">
+                            <span class="schedule-time">09:00 AM</span>
+
+                            <div class="schedule-indicator purple-line"></div>
+
+                            <div>
+                                <strong>Python Practice</strong>
+                                <small>Programming</small>
+                            </div>
+                        </div>
+
+
+                        <div class="schedule-item">
+                            <span class="schedule-time">11:00 AM</span>
+
+                            <div class="schedule-indicator green-line"></div>
+
+                            <div>
+                                <strong>DSA Revision</strong>
+                                <small>Data Structures</small>
+                            </div>
+                        </div>
+
+
+                        <div class="schedule-item">
+                            <span class="schedule-time">02:00 PM</span>
+
+                            <div class="schedule-indicator orange-line"></div>
+
+                            <div>
+                                <strong>Project Work</strong>
+                                <small>StudySync Development</small>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="dashboard-footer">
+                Made with ♡ for your learning journey · StudySync
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
